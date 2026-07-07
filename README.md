@@ -52,4 +52,4 @@ vortextech-aiml-week2/
 
 ## Author
 
-`<YOUR NAME>` — VortexTech AI/ML Internship, Week 2
+Mohid Saleem — VortexTech AI/ML Internship, Week 2
